@@ -120,6 +120,7 @@
       "footer.tagline": "Kurumsal altyapı, bulut, siber güvenlik ve BT danışmanlığında güvenilir teknoloji ortağınız.",
       "footer.categoriesTitle": "Çözüm Alanları",
       "footer.productTitle": "Yazılımlar",
+      "footer.os": "Navvo OS'i deneyin",
       "footer.contactTitle": "İletişim",
       "footer.rights": "Tüm hakları saklıdır.",
 
@@ -247,6 +248,7 @@
       "footer.tagline": "Your trusted technology partner in enterprise infrastructure, cloud, cybersecurity, and IT consulting.",
       "footer.categoriesTitle": "Solution Areas",
       "footer.productTitle": "Software",
+      "footer.os": "Try Navvo OS",
       "footer.contactTitle": "Contact",
       "footer.rights": "All rights reserved.",
 
